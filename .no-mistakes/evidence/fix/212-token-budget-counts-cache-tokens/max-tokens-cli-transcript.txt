@@ -1,0 +1,49 @@
+[?1049h[?25l[H                                                                        [2m✧[0m  [1m°[0m   
+                          [2mg n h f[0m  [2m·[0m  [2mo p e n c o d e[0m                          
+                                                                              [1m·[0m
+                                                                               
+            [1m┏━╸┏━┓┏━┓╺┳┓   ┏┓╻╻┏━╸╻ ╻╺┳╸   ╻ ╻┏━┓╻ ╻┏━╸   ┏━╸╻ ╻┏┓╻[0m            
+[2m╱[0m           [1m┃╺┓┃ ┃┃ ┃ ┃┃   ┃┗┫┃┃╺┓┣━┫ ┃    ┣━┫┣━┫┃┏┛┣╸    ┣╸ ┃ ┃┃┗┫[0m            
+            [1m┗━┛┗━┛┗━┛╺┻┛   ╹ ╹╹┗━┛╹ ╹ ╹    ╹ ╹╹ ╹┗┛ ┗━╸   ╹  ┗━┛╹ ╹[0m     [1m·[0m      
+ [2m·[0m                                                                            [1m°[0m
+     [1m·[0m                              [2mship it[0m                                    
+                                                                               
+   [2m°[0m                                                                           
+                                                                        [2m·[0m      
+                                                                               
+                 [1m00:00:00[0m [2m·[0m 0 total [2m·[0m 0 in [2m·[0m 0 out [2m·[0m 0 commits                 
+                                                                        [2m·[0m    [1m·[0m 
+                                                                       [1m⋆[0m       
+  [1m·[0m                               [2mworking...[0m                                   
+                                                                        [2m⋆[0m      
+                                                                               
+   [1m·[0m                                                                           
+                                                                               
+   [2m·[0m                                  🌒                                       
+                     [2m[ctrl+c to stop, gnhf again to resume][0m                     
+                                                                                [6;1H[0m [22;39H🌓[?25h[?1049l
+  gnhf: Run log: /home/duc/.no-mistakes/worktrees/46b2435c78e7/01M13PBWKCEB7P6YRGW7JEJQM1/.tmp-no-mistakes-test/repo/.gnhf/runs/ship-it-bef426/gnhf.log
+
+
+╭────────────────────────────────────────────────────────────╮
+│ × gnhf stopped                                             │
+│   opencode ran for 0s before: max tokens reached (16/16)   │
+╰────────────────────────────────────────────────────────────╯
+
+  iterations      1 total       1 good       0 failed
+  tokens          16 total      10 in        5 out
+  cache           1 read        0 write      
+  branch diff     1 commit      +1           -0
+  files           0 added       1 updated    0 deleted
+
+  notes           /home/duc/.no-mistakes/worktrees/46b2435c78e7/01M13PBWKCEB7P6YRGW7JEJQM1/.tmp-no-mistakes-test/repo/.gnhf/runs/ship-it-bef426/notes.md
+  debug log       /home/duc/.no-mistakes/worktrees/46b2435c78e7/01M13PBWKCEB7P6YRGW7JEJQM1/.tmp-no-mistakes-test/repo/.gnhf/runs/ship-it-bef426/gnhf.log
+
+  next steps      git log --oneline cf1f23bb77d4..HEAD
+                  git diff --stat cf1f23bb77d4..HEAD
+                  gh pr create
+
+  too much        git push no-mistakes:
+  to review?      https://github.com/kunchenguid/no-mistakes
+
+[exit-code] 0
